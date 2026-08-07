@@ -9,19 +9,19 @@
 
     <properties>
         <java.version>21</java.version>
-        <spring.version>6.2.11</spring.version>
+        <spring.version>6.2.19</spring.version>
 
-        <aspectj.version>1.9.24</aspectj.version>
+        <aspectj.version>1.9.25.1</aspectj.version>
         <jakarta.servlet-api.version>6.1.0</jakarta.servlet-api.version>
         <jakarta.servlet.jsp-api.version>4.0.0</jakarta.servlet.jsp-api.version>
-        <slf4j.version>2.0.17</slf4j.version>
+        <slf4j.version>2.0.18</slf4j.version>
 
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
 
-        <maven-compiler-plugin.version>3.14.1</maven-compiler-plugin.version>
-        <maven-versions-plugin.version>2.19.1</maven-versions-plugin.version>
-        <maven-war-plugin.version>3.4.0</maven-war-plugin.version>
+        <maven-compiler-plugin.version>3.15.0</maven-compiler-plugin.version>
+        <maven-versions-plugin.version>2.21.0</maven-versions-plugin.version>
+        <maven-war-plugin.version>3.5.1</maven-war-plugin.version>
     </properties>
 
     <dependencies>
@@ -98,6 +98,7 @@
                 <version>${maven-versions-plugin.version}</version>
                 <configuration>
                     <rulesUri>file://${project.basedir}/maven-version-rules.xml</rulesUri>
+                    <allowMajorUpdates>false</allowMajorUpdates>
                 </configuration>
             </plugin>
             <plugin>
